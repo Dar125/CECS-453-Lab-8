@@ -84,7 +84,7 @@ flutter run
 
 ## Work Distribution
 
-### Student 1
+### Muhammad Dar
 
 - Firebase project setup
 - Firebase Authentication integration
@@ -93,7 +93,7 @@ flutter run
 - Forgot Password functionality
 - Google Sign-In integration
 
-### Student 2
+### Peter Lam
 
 - Notes application integration
 - Provider updates
@@ -104,6 +104,3 @@ flutter run
 
 ---
 
-## GitHub Repository
-
-(Insert your GitHub repository link here.)

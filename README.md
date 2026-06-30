@@ -1,17 +1,109 @@
-# note_app
+# CECS 453 - Lab Assignment 8
 
-A new Flutter project.
+## Notes App with Firebase Authentication
 
-## Getting Started
+### Team Members
 
-This project is a starting point for a Flutter application.
+-Muhammd Dar
+- Peter Lam
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Description
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This project is a Notes application built in Flutter. It extends our Lab 7 Notes App by adding Firebase Authentication.
+
+Users can:
+
+- Register using an email and password
+- Log in using an email and password
+- Sign in with a Google account
+- Reset their password using the Forgot Password feature
+- Stay signed in until they log out
+- Access the Notes application after successful authentication
+- Log out and return to the login screen
+
+---
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Firebase Authentication
+- Google Sign-In
+- Provider
+- SQLite (from Lab 7)
+
+---
+
+## Features
+
+- Email Registration
+- Email Login
+- Google Login
+- Forgot Password
+- Persistent Login
+- Logout
+- Notes CRUD functionality
+
+---
+
+## Project Structure
+
+```
+lib/
+│
+├── auth/
+├── providers/
+├── repository/
+├── data/
+├── ui/
+└── main.dart
+```
+
+---
+
+## How to Run
+
+1. Clone the repository.
+2. Run:
+
+```bash
+flutter pub get
+```
+
+3. Configure Firebase if needed.
+
+4. Run:
+
+```bash
+flutter run
+```
+
+---
+
+## Work Distribution
+
+### Student 1
+
+- Firebase project setup
+- Firebase Authentication integration
+- Login screen
+- Registration screen
+- Forgot Password functionality
+- Google Sign-In integration
+
+### Student 2
+
+- Notes application integration
+- Provider updates
+- Logout functionality
+- Testing
+- Documentation
+- GitHub repository management
+
+---
+
+## GitHub Repository
+
+(Insert your GitHub repository link here.)
